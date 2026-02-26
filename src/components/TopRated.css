@@ -1,0 +1,145 @@
+/* ================= CONTAINER ================= */
+.toprated-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 60px 20px;
+  background: #f5f5f5;
+}
+
+.toprated-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+/* ================= ROW ================= */
+
+.toprated-row {
+  display: flex;
+  gap: 35px;
+  align-items: flex-start;   /* 🔥 prevents text floating */
+}
+
+/* ================= BANNER ================= */
+/* ===== Banner Card ===== */
+.banner {
+  width: 280px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;   /* 🔥 important */
+  align-items: flex-start;
+}
+
+.banner img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.banner h3 {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.banner p {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* ================= PRODUCTS WRAPPER ================= */
+.products-wrapper {
+  position: relative;
+  flex: 1;
+  overflow: hidden;   /* important */
+}
+
+/* ================= HORIZONTAL SLIDER ================= */
+.products {
+  display: flex;
+  gap: 28px;
+  transition: transform 0.45s ease;
+}
+
+/* ================= PRODUCT CARD ================= */
+.product-card {
+  min-width: 230px;   /* 👈 controls how many visible */
+  max-width: 230px;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  padding: 18px;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.product-card:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 14px;
+  height: 42px;
+  margin-bottom: 6px;
+}
+
+.stars {
+  color: #ffcc00;
+  margin-bottom: 5px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+/* ================= ARROWS ================= */
+.arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: #1e5bff;
+  color: white;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  z-index: 5;
+}
+
+.arrow.right { right: -20px; }
+.arrow.left { left: -20px; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .banner {
+    display: none; /* mobile hides banner like ecommerce sites */
+  }
+
+  .product-card {
+    min-width: 45%;
+    max-width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-card {
+    min-width: 85%;
+    max-width: 85%;
+  }
+}

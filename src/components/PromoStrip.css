@@ -1,0 +1,95 @@
+/* CONTAINER */
+.promo {
+  width: min(1300px, 95%);
+  margin: 30px auto;
+  background: #8be08a;
+  border-radius: 24px;
+  padding: 28px 40px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  align-items: center;
+  gap: 25px;
+}
+
+/* TEXT */
+.promo-text {
+  font-size: clamp(16px, 1.4vw, 24px);
+  font-weight: 700;
+  color: #000;
+  line-height: 1.4;
+}
+
+/* IMAGE */
+.promo-img img {
+  width: 90px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+/* BUTTON DEFAULT (BLUE) */
+.promo-btn {
+  padding: 16px 32px;
+  border-radius: 40px;
+  border: 2px solid transparent;
+  background: #1552ff;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: #000 solid 2px;
+  /* box-shadow: 0 5px 0 #0d2e9c; */
+}
+
+/* HOVER -> GREEN OUTLINE STYLE */
+.promo-btn:hover {
+  background: transparent;
+  color: black;
+  border: 2px solid black;
+  box-shadow: none;
+  transform: translateY(2px);
+}
+
+/* ---------- TABLET ---------- */
+@media (max-width: 900px) {
+  .promo {
+    grid-template-columns: 1fr auto;
+    text-align: center;
+  }
+
+  .promo-img {
+    order: 3;
+    grid-column: span 2;
+  }
+
+  .promo-btn {
+    justify-self: center;
+  }
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 600px) {
+
+  .promo {
+    padding: 22px;
+    gap: 18px;
+    grid-template-columns: 1fr;
+  }
+
+  .promo-text {
+    font-size: 16px;
+  }
+
+  .promo-img img {
+    width: 70px;
+  }
+
+  .promo-btn {
+    width: 160px;
+    margin: auto;
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+}

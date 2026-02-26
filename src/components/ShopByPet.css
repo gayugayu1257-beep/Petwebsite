@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+
+/* GLOBAL RESET (permanent border removal) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border: none !important;
+  outline: none !important;
+}
+
+/* section */
+.shop-container {
+  padding: 70px 0;
+  text-align: center;
+  
+  font-family: "Montserrat", sans-serif;
+}
+
+.shop-container h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+/* slider */
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  gap: 40px;
+  padding: 0 60px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+}
+
+/* EXACT 5 CARDS */
+.card {
+  flex: 0 0 calc((100% - 160px) / 5);
+  text-align: center;
+}
+
+/* green rounded box */
+.image-box {
+  width: 100%;
+  aspect-ratio: 1/1;
+  background: #8be28b;
+  border-radius: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.image-box img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.card:hover .image-box {
+  transform: translateY(-8px);
+}
+
+.card p {
+  margin-top: 18px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* arrows */
+.arrow {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: #2f5cff;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+/* responsive */
+@media (max-width: 1024px) {
+  .card {
+    flex: 0 0 calc((100% - 80px) / 3);
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex: 0 0 calc((100% - 40px) / 2);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    flex: 0 0 100%;
+  }
+}

@@ -1,0 +1,115 @@
+.account-container{
+  width:90%;
+  margin:auto;
+  padding:30px 0;
+  font-family: Arial;
+}
+
+.breadcrumb{
+  color:#555;
+  font-size:14px;
+}
+
+.title{
+  margin:10px 0 20px;
+}
+
+/* GREEN HEADER */
+.account-header{
+  background:#8be28b;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  padding:12px;
+  font-weight:600;
+}
+
+/* GRID */
+.account-grid{
+  display:grid;
+  grid-template-columns:1fr 80px 1fr;
+  gap:40px;
+  margin-top:30px;
+}
+
+/* LEFT */
+.login-left{
+  display:flex;
+  flex-direction:column;
+}
+
+.login-left label{
+  margin:10px 0 5px;
+  font-size:14px;
+}
+
+.login-left input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.login-btn{
+  width:150px;
+  margin-top:20px;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+}
+
+.forgot{
+  margin-top:10px;
+  font-size:14px;
+}
+
+/* DIVIDER */
+.divider{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.divider::before{
+  content:"";
+  position:absolute;
+  width:1px;
+  height:140px;
+  background:#bbb;
+}
+
+.divider span{
+  background:white;
+  padding:8px;
+  z-index:2;
+}
+
+/* RIGHT */
+.register-right{
+  padding-top:10px;
+}
+
+.create-btn{
+  margin-top:15px;
+  padding:12px 18px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  .account-grid{
+    grid-template-columns:1fr;
+  }
+
+  .divider{
+    display:none;
+  }
+
+}

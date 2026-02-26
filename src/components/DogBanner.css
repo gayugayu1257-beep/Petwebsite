@@ -1,0 +1,22 @@
+.banner-full {
+  position: relative;
+
+  /* FORCE FULL SCREEN WIDTH */
+  width: 99vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  height: 450px;
+  overflow: hidden;
+}
+
+.banner-full img {
+  width: 98%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-top: 5px;
+}

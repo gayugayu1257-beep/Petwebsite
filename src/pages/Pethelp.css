@@ -1,0 +1,219 @@
+.pet-services-page {
+  background: #f4f6fb;
+  padding-bottom: 60px;
+}
+
+/* ===== BANNER ===== */
+.banner {
+  position: relative;
+  height: 400px;
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+}
+
+.banner img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== CENTER LOGO ===== */
+.logo-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150px;
+  height: 150px;
+  background: #114bff;
+  border-radius: 50%;
+  color: #fff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 10;
+}
+
+.paw-icons {
+  display: flex;
+  gap: 6px;
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.logo-text {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===== SERVICES FLOATING ===== */
+.services-box {
+  width: 88%;
+  margin: -90px auto 0;
+  background: #fff;
+  border-radius: 22px;
+  padding: 30px;
+
+  display: flex;
+  justify-content: space-between;
+border: #000 solid 1px !important;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  position: relative;
+  z-index: 20;
+}
+
+/* ===== SERVICE CARD ===== */
+.service-card {
+  width: 130px;
+  height: 120px;
+  background: #9aff8f;
+
+  text-align: center;
+  padding: 18px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.service-card p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== PET SERVICES INFO SECTION ===== */
+.pet-services-info {
+  width: 100%;
+  background: #9aff8f;
+  padding: 25px 40px;
+  margin-top: 40px;
+}
+
+.pet-services-info h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+}
+
+.pet-services-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000;
+  max-width: 1100px;
+}
+
+/* ===== OFFERS SECTION ===== */
+.pet-offers {
+  width: 90%;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  
+  overflow: hidden;
+}
+
+.offer-box {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.offer-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.offer-box p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.offer-box.blue {
+  background: #114bff;
+  color: #fff;
+}
+
+.offer-box.green {
+  background: #9aff8f;
+  color: #000;
+}
+
+.offer-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BUTTONS */
+.offer-btn {
+  width: fit-content;
+  padding: 10px 22px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.offer-btn.white {
+  background: #fff;
+  color: #114bff;
+}
+
+.offer-btn.blue {
+  background: #114bff;
+  color: #fff;
+}
+
+/* ===== 3 BOX OFFER SECTION ===== */
+.triple-offers {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 60px auto;
+  max-width: 1200px;
+}
+
+.triple-card {
+  border: 1px solid #999 !important;
+  padding: 30px 25px;
+  width: 320px;
+  text-align: center;
+  background: #fff;
+}
+
+.triple-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.triple-card button {
+  background: #0052ff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.triple-card button:hover {
+  background: #003ecc;
+}

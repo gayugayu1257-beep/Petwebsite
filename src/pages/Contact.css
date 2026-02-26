@@ -1,0 +1,174 @@
+.contact-container{
+max-width:1200px;
+margin:auto;
+padding:30px;
+font-family:Poppins;
+}
+
+/* breadcrumb */
+
+.breadcrumb{
+font-size:14px;
+margin-bottom:5px;
+
+}
+
+.home-link{
+cursor:pointer;
+font-weight:500;
+}
+
+.home-link:hover{
+text-decoration:none;
+}
+
+/* title */
+
+.title{
+margin-bottom:20px;
+font-size:28px;
+font-weight:600;
+}
+
+/* help box */
+
+.help-box{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 25px;
+
+/* FORCE BORDER */
+border:1px solid #2e2d2d !important;
+
+border-radius:14px;
+
+box-shadow:0 4px 8px rgba(0,0,0,0.15);
+
+margin-bottom:35px;
+}
+
+.help-left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.help-icon{
+font-size:28px;
+}
+
+/* sign button */
+
+.signin-btn{
+background:#2f6fed;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* section titles */
+
+.section-title{
+text-align:left !important;
+margin:25px 0 20px 0;
+font-size:22px;
+font-weight:600;
+}
+
+/* quick links */
+
+.quick-links{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+
+}
+
+/* quick cards */
+
+.quick-card{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:22px;
+
+/* FORCE BORDER */
+border:1px solid #000 !important;
+
+border-radius:14px;
+
+background:white;
+
+}
+
+.card-left{
+display:flex;
+gap:12px;
+}
+
+.card-icon{
+font-size:22px;
+}
+
+.arrow-icon{
+color:#2f6fed;
+font-size:24px;
+}
+
+/* browse topics */
+
+.topics{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
+
+}
+
+.topic-card{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:16px 18px;
+
+/* FORCE BORDER */
+border:1px solid #000 !important;
+
+border-radius:14px;
+
+background:white;
+
+}
+
+.topic-arrow{
+color:#2f6fed;
+font-size:24px;
+}
+
+/* contact info */
+
+.contact-desc{
+margin-bottom:10px;
+}
+
+.contact-info{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.info-row{
+display:flex;
+align-items:center;
+gap:10px;
+}

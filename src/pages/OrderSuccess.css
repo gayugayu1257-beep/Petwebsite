@@ -1,0 +1,45 @@
+.success-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.breadcrumbs {
+  text-align: left;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.success-card {
+  background: #8ddc7f;
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 15px rgba(0,0,0,0.2);
+}
+
+.success-text {
+  margin: 20px 0;
+}
+
+.billing-section {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.billing-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  margin-top: 25px;
+  background: #1a4cff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}

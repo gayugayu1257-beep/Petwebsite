@@ -1,0 +1,69 @@
+.services {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+ 
+  flex-wrap: wrap;
+}
+
+.service-card {
+  text-align: center;
+  width: 140px;
+}
+
+/* .icon-circle {
+  width: 80px;
+  height: 80px;
+  background: #70bbe4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 30px;
+  color: #1a1a1a;
+}
+
+.service-card p {
+  margin-top: 1px;
+  font-size: 14px;
+} */
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+/* 👇 GREEN BOX */
+.service-card {
+  text-align: center;
+  width: 140px;
+  background: #85ee79;
+  padding: 20px 10px;
+  border-radius: 12px;
+}
+
+/* 👇 BLUE ROUND ICON */
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background: #70bbe4;          /* BLUE */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;           /* gap below icon */
+  font-size: 30px;
+  color: #1a1a1a;
+}
+
+/* TITLE */
+.service-card p {
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 500;
+}

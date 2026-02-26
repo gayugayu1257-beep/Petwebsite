@@ -1,0 +1,63 @@
+.consult-wrapper {
+  background: #f2f2f2;
+  padding-top: 60px;
+  position: relative;
+}
+
+/* WHITE CARD */
+.consult-card {
+  width: 70%;
+  margin: auto;
+  background: white;
+  border-radius: 20px;
+  padding: 15px;
+  border: 1px solid #333 !important;
+  position: relative;
+  z-index: 5;
+}
+
+/* IMAGE */
+.consult-image {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+/* GREEN SECTION */
+.consult-green {
+  background: #8be28a;
+  margin-top: -80px;
+  padding: 120px 20px 60px 20px;
+  text-align: center;
+}
+
+.consult-green p {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.consult-green button {
+  background: #1f4cff;
+  color: white;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.consult-green button:hover {
+  background: #173ed6;
+}
+
+@media (max-width: 768px) {
+  .consult-card {
+    width: 90%;
+  }
+
+  .consult-green {
+    padding-top: 100px;
+  }
+}
