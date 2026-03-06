@@ -14,10 +14,32 @@ const productsData = [
 ];
 
 export default function CatPage() {
+
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [sortOption, setSortOption] = useState("default");
 
+  // ✅ ADD TO CART FUNCTION
   const handleAddToCart = (product) => {
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    const index = cart.findIndex(item => item.id === product.id);
+
+    if (index !== -1) {
+      cart[index].qty += 1;
+    } 
+    else {
+      cart.push({
+        id: product.id,
+        name: product.title,
+        price: product.price,
+        image: product.image,
+        qty: 1
+      });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
     setSelectedProduct(product);
   };
 
@@ -25,21 +47,26 @@ export default function CatPage() {
     setSelectedProduct(null);
   };
 
-  // 🔥 SORT LOGIC
+  // SORT PRODUCTS
   const sortedProducts = [...productsData].sort((a, b) => {
+
     if (sortOption === "low") {
       return a.price - b.price;
     }
+
     if (sortOption === "high") {
       return b.price - a.price;
     }
+
     if (sortOption === "newest") {
       return b.id - a.id;
     }
-    return 0; // default
+
+    return 0;
   });
 
   return (
+
     <div className="cat-wrapper">
 
       {/* Breadcrumb */}
@@ -49,6 +76,7 @@ export default function CatPage() {
 
       {/* Header */}
       <div className="cat-header">
+
         <button className="filter-btn">☰ Filters</button>
 
         <h2 className="cat-title">Cat</h2>
@@ -63,6 +91,7 @@ export default function CatPage() {
           <option value="high">Price: High to Low</option>
           <option value="newest">Newest</option>
         </select>
+
       </div>
 
       {/* Layout */}
@@ -70,6 +99,7 @@ export default function CatPage() {
 
         {/* LEFT SIDEBAR */}
         <div className="left-sidebar">
+
           <h4 className="sidebar-heading">Top Deals</h4>
 
           <div className="sidebar-item">
@@ -101,16 +131,25 @@ export default function CatPage() {
             <h5>Natural Food</h5>
             <p>Make your dog more healthy</p>
           </div>
+
         </div>
+
 
         {/* RIGHT PRODUCTS */}
         <div className="right-products">
+
           <div className="product-grid">
+
             {sortedProducts.map((item) => (
+
               <div className="product-card" key={item.id}>
+
                 <img src={item.image} alt={item.title} />
+
                 <h4>{item.title}</h4>
+
                 <p className="price">₹ {item.price}</p>
+
                 <p className="weight">{item.weight}</p>
 
                 <button
@@ -119,30 +158,45 @@ export default function CatPage() {
                 >
                   Add to Cart
                 </button>
+
               </div>
+
             ))}
+
           </div>
+
         </div>
 
       </div>
 
-      {/* Popup */}
+      {/* POPUP */}
       {selectedProduct && (
+
         <div className="modal-overlay">
+
           <div className="modal-box">
+
             <h3>{selectedProduct.title}</h3>
+
             <p><strong>Price:</strong> ₹ {selectedProduct.price}</p>
+
             <p><strong>Weight:</strong> {selectedProduct.weight}</p>
 
             <p className="success-msg">
               Successfully Added to Cart!
             </p>
 
-            <button className="close-btn" onClick={closeModal}>
+            <button
+              className="close-btn"
+              onClick={closeModal}
+            >
               Close
             </button>
+
           </div>
+
         </div>
+
       )}
 
     </div>
